@@ -32,9 +32,9 @@ ARG NVM_VERSION=v0.41.0
 # renovate: datasource=node-version depName=node versioning=node
 ARG NODE_22_VERSION=22.23.5
 # renovate: datasource=node-version depName=node versioning=node
-ARG NODE_24_VERSION=24.22.3
+ARG NODE_24_VERSION=24.23.0
 # renovate: datasource=node-version depName=node versioning=node
-ARG NODE_26_VERSION=26.13.1
+ARG NODE_26_VERSION=26.14.0
 # hadolint ignore=SC1091, SC2016
 RUN git clone --depth 1 --branch "$NVM_VERSION" https://github.com/nvm-sh/nvm.git ~/.nvm && \
     echo -e 'export NVM_DIR="$HOME/.nvm"\n[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm\n' >> ~/.bashrc \
